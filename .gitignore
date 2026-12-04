@@ -1,0 +1,57 @@
+# pytorchexam 용 .gitignore
+# 노트북(.ipynb)만 올리고, 데이터·모델·환경 파일은 올리지 않는다.
+
+# ── 데이터셋 (pytorch/book_src 로 연결된 링크 폴더 · 다운로드 데이터) ──
+data/
+.data/
+MNIST_DATASET/
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.csv
+*.tsv
+*.txt
+!requirements*.txt
+
+# ── 학습된 모델 · 가중치 · 체크포인트 ──
+*.model
+*.nlp
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.bin
+*.onnx
+checkpoints/
+
+# ── 실행 중 생기는 출력물 (TensorBoard 로그, 이미지 결과 등) ──
+runs/
+scalar/
+logs/
+lightning_logs/
+events.out.tfevents.*
+img/
+
+# ── 파이썬 · 주피터 캐시 ──
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ── 가상환경 · 비밀정보 ──
+.venv/
+venv/
+env/
+.env
+
+# ── IDE · OS 파일 ──
+.idea/
+.vscode/
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
